@@ -1,0 +1,121 @@
+
+========= BILL RECORD =========
+Customer: ert
+Phone: 102
+Milk  Qty: 2.00  Total: 24.00
+Grand Total: 24.00
+=================================
+
+======= BILL RECORD =======
+Customer: shee
+Phone: 8088327200
+
+ID   Name        Qty       Price      Total
+----------------------------------------------
+105   Milk       2.00     12.00    24.00 
+
+Subtotal     : 24.00
+GST (2%)     : 0.48
+Grand Total  : 24.48
+===============================
+
+
+======= BILL RECORD =======
+Customer: shre
+Phone: 1236547890
+
+ID   Name        Qty       Price      Total
+----------------------------------------------
+101   Rice       2.00     50.00    100.00
+
+Subtotal     : 100.00
+GST (2%)     : 2.00
+Grand Total  : 102.00
+===============================
+
+
+======= BILL RECORD =======
+Customer: shee
+Phone: 8088327200
+
+ID   Name        Qty       Price      Total
+----------------------------------------------
+106   Bread      2.00     15.00    30.00 
+
+Subtotal     : 30.00
+GST (2%)     : 0.60
+Grand Total  : 30.60
+===============================
+
+
+======= BILL RECORD =======
+Customer: shee
+Phone: 8088327200
+
+ID   Name        Qty       Price      Total
+----------------------------------------------
+103   Sugar      1.00     40.00    40.00 
+102   Wheat      3.00     45.00    135.00
+
+Subtotal     : 175.00
+GST (2%)     : 3.50
+Grand Total  : 178.50
+===============================
+
+
+======= BILL RECORD =======
+Customer: shee
+Phone: 8088327201
+
+ID   Name        Qty       Price      Total
+----------------------------------------------
+103   Sugar      3.00     40.00    120.00
+
+Subtotal     : 120.00
+GST (2%)     : 2.40
+Grand Total  : 122.40
+===============================
+
+
+======= BILL RECORD =======
+Customer: shee
+Phone: 8088327201
+
+ID   Name        Qty       Price      Total
+----------------------------------------------
+102   Wheat      5.00     45.00    225.00
+
+Subtotal     : 225.00
+GST (2%)     : 4.50
+Grand Total  : 229.50
+===============================
+
+
+======= BILL RECORD =======
+Customer: rics
+Phone: 1236547890
+
+ID   Name        Qty       Price      Total
+----------------------------------------------
+101   Rice       3.00     50.00    150.00
+
+Subtotal     : 150.00
+GST (2%)     : 3.00
+Grand Total  : 153.00
+===============================
+
+
+======= BILL RECORD =======
+Customer: cisc
+Phone: 1236045987
+
+ID   Name        Qty       Price      Total
+----------------------------------------------
+102   Wheat      1.00     45.00    45.00 
+105   Milk       12.00    20.00    240.00
+
+Subtotal     : 285.00
+GST (2%)     : 5.70
+Grand Total  : 290.70
+===============================
+

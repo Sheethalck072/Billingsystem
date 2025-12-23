@@ -1,1 +1,4 @@
-*.exe 
+*.exe
+functions.c.txt
+functions.h.txt
+main.c.txt
